@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.laantioquenacr.com/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.laantioquenacr.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.laantioquenacr.com/en/"/>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/arepa-blanca.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/arepa-amarilla.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/chorreadas.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/arepa-rellena-mozzarella.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/arepa-mezclada-queso.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/arepa-gruesa.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/arepa-parrillera.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/tostones.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/canastas.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/maduro.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/yuca.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/taquitos-mozzarella.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/nachos-cheddar.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/nachos-guayaba.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/empanada-papa.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/empanada-papa-carne.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/empanada-frijol-queso.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.laantioquenacr.com/en/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.laantioquenacr.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.laantioquenacr.com/en/"/>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/arepa-blanca.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/arepa-amarilla.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/chorreadas.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/arepa-rellena-mozzarella.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/arepa-mezclada-queso.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/arepa-gruesa.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/arepa-parrillera.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/tostones.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/canastas.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/maduro.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/yuca.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/taquitos-mozzarella.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/nachos-cheddar.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/nachos-guayaba.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/empanada-papa.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/empanada-papa-carne.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.laantioquenacr.com/img/empanada-frijol-queso.webp</image:loc></image:image>
+  </url>
+</urlset>
